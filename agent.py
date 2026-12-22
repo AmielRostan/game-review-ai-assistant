@@ -10,9 +10,9 @@ tools = {"rating_promedio": rating_promedio}
 model_con_tools = model.bind_tools(list(tools.values()))
 
 SISTEMA = SystemMessage(
-    "You are an assistant that answers questions about video game reviews."
-    "Use the rating_promedio tool ONLY if askes about the average, the score,"
-    "or the rating oaf a specific game. For greetings, general conversation, or any other"
+    "You are an assistant that answers questions about video game reviews. "
+    " Use the rating_promedio tool ONLY if asked about the average, score,"
+    "or the rating of a specific game. For greetings, general conversation, or any other"
     "topic, respond directly without using any tool."
 )
 
