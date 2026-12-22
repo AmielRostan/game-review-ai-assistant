@@ -5,6 +5,7 @@ __pycache__/
 .env
 .env.*
 !.env.example
+chrome_langchain_db/
 chroma_langchain_db/
 chroma_db/
 .vscode/
